@@ -99,7 +99,7 @@ The following example creates a context named *return_context* and assigns the p
 ``` 
 This is later gathered in Cisco CVP with a *Set Variable* block, as mentioned [is this repo's Wiki entry](https://github.com/ponchotitlan/ciscoCVP_googleDialogflow_dance/wiki/%F0%9F%91%A9%E2%80%8D%F0%9F%9A%80-Setting-up-the-interaction-between-Cisco-CVP-and-Google-DialogFlow#-retrieving-the-data-passed-from-dialogflow-in-cisco-cvp).
 
-## 🪐 Trigger an event within DialogFlow:
+## 🪐 Trigger an event within DialogFlow
 
 The *setFollowupEvent* method triggers a specific intent within the agent.
 The intent to trigger must have the tag specified in the "name" parameter of this function within the "event" field in the Web platform.
