@@ -15,7 +15,7 @@ Additionally, CVP can retrieve general parameters from DialogFlow. This is usefu
                                route call to agent)                 |        |                               
 ```
 
-# Receiving data from the Middleware (via DialogFlow) in Cisco CVP
+## 🪐 Receiving data from the Middleware (via DialogFlow) in Cisco CVP
 
 ![CVP General Diagram](https://github.com/ponchotitlan/ciscoCVP_googleDialogflow_dance/blob/main/screenshots/cvp_001.PNG)
 
@@ -26,7 +26,7 @@ The following parameters of the *Voice Element - DialogFlow* block enable the in
 
 ![CVP General Diagram](https://github.com/ponchotitlan/ciscoCVP_googleDialogflow_dance/blob/main/screenshots/cvp_002.PNG)
 
-# Retrieving the data passed from DialogFlow in Cisco CVP
+## 🪐 Retrieving the data passed from DialogFlow in Cisco CVP
 
 The *Decision Editor* block attached to the DialogFlow block performs a polling on each turn in order to check which is the current intent. It is possible to specify the name of a specific intent in order to know when it's time to return the call flow to CVP and work with the outcomes from DialogFlow.
 
@@ -59,7 +59,7 @@ The following Decision Editor statements performs the evaluation aforementioned:
 
 Finally, based on the exit state, the call flow can be routed to different subflows. Another use case is the usage of this data directly for other purposes such as customer ID, etc.
 
-# Sending data to the Middleware (via DialogFlow) from Cisco CVP
+## 🪐 Sending data to the Middleware (via DialogFlow) from Cisco CVP
 
 For this use case, we can use the exact same CallStudio layout, just adjusted for a different DialogFlow intent:
 
