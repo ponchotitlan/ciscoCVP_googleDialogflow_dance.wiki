@@ -108,3 +108,22 @@ Additionally, this triggered intent can render dynamic text. It is necessary to 
 
 ![CVP General Diagram](https://github.com/ponchotitlan/ciscoCVP_googleDialogflow_dance/blob/main/screenshots/df_01.PNG)
 ![CVP General Diagram](https://github.com/ponchotitlan/ciscoCVP_googleDialogflow_dance/blob/main/screenshots/df_02.PNG)
+
+## 🪐 Plug-n-play: Add a new block to the Web server
+
+Once your intent handler is ready, it is necessary to refer to the *handler.js* file and add the corresponding references. First of all, add your new script as a module in the following code snippet:
+
+``` 
+const MY_INTENT_A = require('./intent-handlers/my_intent_A');
+...
+``` 
+
+Then, add the mapping to your intent in the following code snippet:
+``` 
+    ...
+    intentMap.set('name_of_my_intent_A_in_dialogflow', MY_INTENT_A);
+    ...
+``` 
+
+It is very important that the string in the first part of this function matches the name of your intent in DialogFlow. This value is case sensitive!
+Now, your new handler is enabled to operate and manage all POST requests with data from different sources.
