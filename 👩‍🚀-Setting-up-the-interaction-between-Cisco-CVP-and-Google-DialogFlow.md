@@ -69,7 +69,7 @@ The only difference is that the DialogFlow block will send information to the Mi
 
 In the same screen where the common parameters are setup, it is possible to input the following VoiceXML property:
 ```
-DialogFlow.queryParams.payload
+Dialogflow.queryParams.payload
 ```
 
 In the *Value* field, we can put any data required, like PSTN-related such as DNIS, ANI, etc., Local Variables, Session Variables, etc:
